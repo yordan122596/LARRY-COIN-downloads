@@ -2,7 +2,7 @@
 
 Official public distribution page for the LARRY COIN Android application.
 
-## Latest verified build
+## Latest verified release
 
 - Version: **1.0.193**
 - Android package: `com.larrycoin.app`
@@ -10,7 +10,11 @@ Official public distribution page for the LARRY COIN Android application.
 - Build: signed release APK
 - SHA-256: `6104f181ec9ebd5426b3ae8b4983fe9a4450a19122d0b2c521e76cbffdc03c95`
 
-The APK binary will be attached to the GitHub release after the upload is completed. Until then, this repository contains release information and installation guidance only.
+## Download
+
+**[Download LARRY COIN v1.0.193 APK](https://github.com/yordan122596/LARRY-COIN-downloads/releases/download/v1.0.193/LARRY-COIN-1.0.193-release.apk)**
+
+[View release details and assets](https://github.com/yordan122596/LARRY-COIN-downloads/releases/tag/v1.0.193)
 
 ## Files
 
