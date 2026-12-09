@@ -1,0 +1,33 @@
+PANDUAN INSTALASI LARRY COIN v1.0.193
+======================================
+
+1. Download the official LARRY COIN APK from the release page:
+   https://github.com/yordan122596/LARRY-COIN-downloads/releases
+
+2. On Android, open the downloaded APK file.
+
+3. If Android asks for permission, allow "Install unknown apps"
+   for the browser or file manager you used to download the APK.
+
+4. Return to the APK and continue installation.
+
+5. Open LARRY COIN after installation.
+
+SECURITY CHECK
+--------------
+Before installing, verify the APK SHA-256 checksum:
+
+6104f181ec9ebd5426b3ae8b4983fe9a4450a19122d0b2c521e76cbffdc03c95
+
+Only install APK files obtained from the official repository/release page.
+
+APP INFORMATION
+---------------
+App: LARRY COIN
+Version: 1.0.193
+Version code: 193
+Package: com.larrycoin.app
+
+If you already have LARRY COIN installed, install the update over the
+existing app. Do not uninstall first, because uninstalling may remove
+local app data.
